@@ -37,5 +37,8 @@
 	"imports": {
 		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
+	},
+	"dependencies": {
+		"@poppanator/sveltekit-svg": "7.0.1"
 	}
 }

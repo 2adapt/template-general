@@ -1,5 +1,7 @@
 <script lang="ts">
 	import Counter from './Counter.svelte';
+	// import check_circle_1__light from '$lib/images/check_circle_1__light.svg?src';
+	// import interface_validation_check_circle__mini_bold from '$lib/images/interface_validation_check_circle__mini_bold.svg?src';
 </script>
 
 <svelte:head>
@@ -22,6 +24,10 @@
 
 	<Counter />
 </section>
+
+<div class="inline border border-red-500">
+	<!--<span>{@html check_circle_1__light}</span>-->
+</div>
 
 <style>
 	section {
